@@ -28,7 +28,7 @@ const experiences: Experience[] = [
     year: 'May 2026 – Present',
     title: 'Warehouse Staff',
     company: 'Iron Peak Development Corporation',
-    description: 'I manage daily warehouse and motorpool operations by monitoring construction materials and equipment, processing requests, and preparing usage reports to ensure proper tracking and availability of company resources. I also provide basic office IT support, including troubleshooting, computer setup, and routine system maintenance.',
+    description: 'I handle day-to-day warehouse operations, from monitoring construction material inventories and processing requests to preparing usage reports that keep resources accurately tracked and available. I also provide basic office IT support, including troubleshooting, computer setup, and routine system maintenance.',
     technologies: ['Reporting & Analysis', 'Management', 'IT Support', 'System Maintenance'],
   },
   {
